@@ -1,6 +1,6 @@
-# Host / OS Brute-Force HIDS & HIPS (`host_ids_ips.py`)
+# Wireda Host — Host / OS Brute-Force HIDS & HIPS (`host_ids_ips.py`)
 
-[![CI](https://github.com/Alenkaa-Uther-Argan/host-os-bruteforce-ids-ips/actions/workflows/ci.yml/badge.svg)](https://github.com/Alenkaa-Uther-Argan/host-os-bruteforce-ids-ips/actions/workflows/ci.yml)
+[![CI](https://github.com/Alenkaa-Uther-Argan/wireda-host/actions/workflows/ci.yml/badge.svg)](https://github.com/Alenkaa-Uther-Argan/wireda-host/actions/workflows/ci.yml)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero%20(stdlib)-brightgreen.svg)
 ![Platform: Windows | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-informational.svg)
