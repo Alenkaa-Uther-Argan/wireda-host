@@ -1,5 +1,10 @@
 # Host / OS Brute-Force HIDS & HIPS (`host_ids_ips.py`)
 
+[![CI](https://github.com/Alenkaa-Uther-Argan/host-os-bruteforce-ids-ips/actions/workflows/ci.yml/badge.svg)](https://github.com/Alenkaa-Uther-Argan/host-os-bruteforce-ids-ips/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![Dependencies: Zero](https://img.shields.io/badge/dependencies-zero%20(stdlib)-brightgreen.svg)
+![Platform: Windows | Linux](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-informational.svg)
+
 Sistem **Host Intrusion Detection System (HIDS)** dan **Host Intrusion Prevention System (HIPS)** mandiri berbasis Python (100% *Python Standard Library*, tanpa dependensi eksternal) untuk mendeteksi dan memblokir serangan *brute force* di tingkat Sistem Operasi pada **Windows** (RDP, SMB, Local/Network Auth) dan **Linux** (OpenSSH & PAM).
 
 ---
